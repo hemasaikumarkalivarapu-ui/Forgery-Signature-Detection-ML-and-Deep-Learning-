@@ -1,0 +1,19 @@
+{
+    "threshold": 0.56,
+    "validation_max_threshold": 0.7428898513317108,
+    "backbone_name": "resnet34",
+    "scoring_method": "centroid_l2_tta",
+    "tta_angles": [
+        0,
+        -3,
+        3
+    ],
+    "enrollment_count": 8,
+    "target_impostor_far": 0.05,
+    "target_forgery_far": 0.05,
+    "validation_genuine_acceptance": 1.0,
+    "validation_impostor_far": 0.02159090909090909,
+    "validation_forgery_far": 0.011363636363636364,
+    "validation_balanced_accuracy": 0.9898715415019763,
+    "best_epoch": 2
+}

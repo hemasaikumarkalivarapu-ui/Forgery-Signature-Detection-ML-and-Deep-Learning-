@@ -1,0 +1,33 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Datasets (download CEDAR separately)
+dataset/
+
+# Large trained model weights (use GitHub Releases or train locally)
+models/*.pth
+models/*.pt
+
+# Local user enrollment SQLite databases
+app/*.db
+*.sqlite
+*.sqlite3
+
+# Streamlit & IDE files
+.streamlit/
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# OS & Office temp files
+.DS_Store
+Thumbs.db
+~$*.docx

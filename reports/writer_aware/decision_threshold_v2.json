@@ -1,0 +1,11 @@
+{
+    "threshold": 0.24675850570201874,
+    "enrollment_count": 8,
+    "target_impostor_far": 0.05,
+    "target_forgery_far": 0.05,
+    "validation_genuine_acceptance": 0.8352272727272727,
+    "validation_impostor_far": 0.048863636363636366,
+    "validation_forgery_far": 0.0,
+    "validation_balanced_accuracy": 0.8963685770750989,
+    "best_epoch": 1
+}

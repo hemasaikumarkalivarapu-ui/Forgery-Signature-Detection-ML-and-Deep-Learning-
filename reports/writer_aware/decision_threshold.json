@@ -1,0 +1,11 @@
+{
+    "threshold": 0.23507110774517062,
+    "impostor_far": 0.048295454545454544,
+    "forgery_far": 0.0,
+    "genuine_frr": 0.1647727272727273,
+    "genuine_acceptance": 0.8352272727272727,
+    "target_impostor_far": 0.05,
+    "target_forgery_far": 0.05,
+    "enrollment_count": 8,
+    "calibration_method": "maximum_genuine_acceptance_under_5_percent_far_constraints"
+}

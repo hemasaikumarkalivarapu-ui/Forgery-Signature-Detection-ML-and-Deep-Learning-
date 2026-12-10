@@ -1,0 +1,13 @@
+split,writer_id,actual_label,predicted_label,distance,correct,image1,image2,pair_type
+test,7,0,1,0.49246519804000854,0,dataset/processed/grayscale/genuine/original_7_2.png,dataset/processed/grayscale/forged/forgeries_7_9.png,forged
+test,7,0,1,0.6365848779678345,0,dataset/processed/grayscale/genuine/original_7_5.png,dataset/processed/grayscale/forged/forgeries_7_19.png,forged
+test,7,0,1,0.3319862484931946,0,dataset/processed/grayscale/genuine/original_7_7.png,dataset/processed/grayscale/forged/forgeries_7_21.png,forged
+test,9,0,1,0.6077536940574646,0,dataset/processed/grayscale/genuine/original_9_11.png,dataset/processed/grayscale/forged/forgeries_9_13.png,forged
+test,9,0,1,0.7794079780578613,0,dataset/processed/grayscale/genuine/original_9_12.png,dataset/processed/grayscale/forged/forgeries_9_1.png,forged
+test,9,0,1,0.7121849656105042,0,dataset/processed/grayscale/genuine/original_9_15.png,dataset/processed/grayscale/forged/forgeries_9_12.png,forged
+test,9,0,1,0.5850340723991394,0,dataset/processed/grayscale/genuine/original_9_17.png,dataset/processed/grayscale/forged/forgeries_9_6.png,forged
+test,9,0,1,0.23352181911468506,0,dataset/processed/grayscale/genuine/original_9_18.png,dataset/processed/grayscale/forged/forgeries_9_19.png,forged
+test,9,0,1,0.14155207574367523,0,dataset/processed/grayscale/genuine/original_9_19.png,dataset/processed/grayscale/forged/forgeries_9_22.png,forged
+test,9,0,1,0.4882652759552002,0,dataset/processed/grayscale/genuine/original_9_2.png,dataset/processed/grayscale/forged/forgeries_9_23.png,forged
+test,9,0,1,0.47085121273994446,0,dataset/processed/grayscale/genuine/original_9_5.png,dataset/processed/grayscale/forged/forgeries_9_9.png,forged
+test,9,0,1,0.05315040051937103,0,dataset/processed/grayscale/genuine/original_9_9.png,dataset/processed/grayscale/forged/forgeries_9_16.png,forged

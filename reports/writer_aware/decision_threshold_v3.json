@@ -1,0 +1,12 @@
+{
+    "threshold": 0.6776623427867889,
+    "scoring_method": "centroid_l2",
+    "enrollment_count": 8,
+    "target_impostor_far": 0.05,
+    "target_forgery_far": 0.05,
+    "validation_genuine_acceptance": 1.0,
+    "validation_impostor_far": 0.036931818181818184,
+    "validation_forgery_far": 0.041666666666666664,
+    "validation_balanced_accuracy": 0.9812252964426877,
+    "best_epoch": 2
+}

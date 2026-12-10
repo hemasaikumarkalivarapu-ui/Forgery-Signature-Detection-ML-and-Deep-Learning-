@@ -1,0 +1,32 @@
+# Deep Learning - CUDA 12.8
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+torchaudio==2.11.0+cu128
+
+# Image Processing
+opencv-python==5.0.0.93
+pillow
+
+# Data Analysis
+numpy==2.4.6
+pandas==3.1.1
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+
+# Explainable AI
+grad-cam
+
+# Web Application
+streamlit==1.67.0
+
+# Development Tools
+jupyter
+notebook
+tqdm
+pyyaml

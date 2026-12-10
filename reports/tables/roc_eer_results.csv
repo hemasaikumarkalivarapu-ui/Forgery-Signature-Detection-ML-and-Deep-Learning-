@@ -1,0 +1,13 @@
+Metric,Value
+Test Samples,528.0
+Accuracy (%),97.72727272727273
+ROC-AUC,1.0
+Equal Error Rate (%),0.0
+EER Threshold,0.0028154882602393627
+Selected Threshold,0.7903763835784048
+FAR (%),4.545454545454546
+FRR (%),0.0
+True Negatives,252.0
+False Positives,12.0
+False Negatives,0.0
+True Positives,264.0
